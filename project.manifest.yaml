@@ -1,0 +1,13 @@
+project:
+  name: Bar
+  status: draft
+
+foundation:
+  repo_url: git@github.com:fishmandev/fn-test.git
+  default_branch: main
+
+roles:
+  architect:
+    command: codex
+    args: |
+      -m gpt-5.3-codex-spark -c model_reasoning_effort=low exec '%S' --json --dangerously-bypass-approvals-and-sandbox
